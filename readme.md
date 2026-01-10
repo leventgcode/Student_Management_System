@@ -8,6 +8,7 @@ A console-based student record management system written in C.
 - Binary file storage
 - Menu-driven interface
 - Linked list–based data management
+- Prevent duplicate student IDs
 
 ## Technologies
 - C
